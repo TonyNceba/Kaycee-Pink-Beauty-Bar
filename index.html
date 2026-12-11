@@ -1,125 +1,213 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kaycee Pink Beauty Bar</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,700;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#fff3f6;--ink:#4a1630;--muted:#8a5a70;--pink:#e5308a;--deep:#b8205f;--gold:#9a6b00;--card:#ffffff;--line:#f3c9d8;--wa:#1faa59;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a0d1c;--ink:#ffe9f1;--muted:#e0adc4;--card:#3b1328;--line:#6a2a4b;--gold:#e8b84a}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif;line-height:1.5}
-main{max-width:440px;margin:0 auto;padding:24px 18px 40px}
-.logo{display:block;width:100%;max-width:340px;margin:0 auto 6px}
-.tag{text-align:center;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:1.15rem;color:var(--deep);margin:0 0 22px}
-.btns{display:grid;gap:12px}
-.btn{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;text-decoration:none;font-weight:700;font-size:1.05rem;color:#fff;border:2px solid transparent}
-.btn small{display:block;font-weight:400;font-size:.82rem;opacity:.92}
-.btn svg{width:28px;height:28px;flex:none;fill:currentColor}
-.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.book{background:var(--pink);font-size:1.2rem;padding:20px 18px}
-.wa{background:var(--wa)}
-.call{background:var(--deep)}
-.fb{background:#1877f2}
-.map{background:var(--card);color:var(--ink);border-color:var(--pink)}
-h2{font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin:34px 0 4px;color:var(--deep)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:#ff8fc0}}
-.sub{margin:0 0 10px;color:var(--muted);font-size:.9rem}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;padding:0 16px}
-summary{cursor:pointer;padding:14px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between}
-summary::after{content:"+";color:var(--pink);font-size:1.3rem;line-height:1}
-details[open] summary::after{content:"\2212"}
-summary::-webkit-details-marker{display:none}
-ul{list-style:none;margin:0;padding:0 0 12px}
-li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px dashed var(--line);font-size:.95rem}
-li b{white-space:nowrap;color:var(--deep)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) li b{color:#ff8fc0}}
-.addr{margin-top:30px;text-align:center;color:var(--muted);font-size:.95rem}
-.addr strong{color:var(--ink);display:block}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.g{padding:0;border:0;border-radius:14px;overflow:hidden;background:var(--line);cursor:zoom-in;aspect-ratio:3/4}
-.g.wide{grid-column:1/-1;aspect-ratio:4/3}
-.g img{width:100%;height:100%;object-fit:cover;display:block}
-.g:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:92vh}
-dialog::backdrop{background:rgba(40,8,24,.85)}
-dialog img{max-width:94vw;max-height:88vh;border-radius:12px;display:block}
-dialog button{display:block;margin:10px auto 0;background:var(--pink);color:#fff;border:0;border-radius:20px;padding:10px 26px;font:700 1rem "Nunito Sans",sans-serif}
-li{align-items:center}
-.pr{display:flex;align-items:center;gap:10px;flex:none}
-.bk{background:var(--deep);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:6px 14px;border-radius:14px}
-.bk:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.vids{display:grid;gap:10px}
-.vids video{width:100%;border-radius:14px;background:#000;display:block;aspect-ratio:640/368}
-</style></head><body><main>
-<img class="logo" alt="Kaycee Pink Beauty Bar" src="https://via.placeholder.com/340x120/e5308a/ffffff?text=Kaycee+Pink+Beauty+Bar">
-<p class="tag">Nails · Lashes · Pedicure · Beauty</p>
-<div class="btns">
-<a class="btn book" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
-<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-Book now
-<small>WhatsApp · Fastest reply</small>
-</a>
-<a class="btn wa" href="https://wa.me/27815472061" target="_blank" rel="noopener">
-<svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 012.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.188 8.188 0 01-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24zM8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.87.86-.87 2.09 0 1.24.89 2.42 1.01 2.59 1.39 1.74 3.4 2.81 3.45 2.83.05.02.8.12 1.13.07.33-.05 1.12-.46 1.28-.9.16-.44.16-.81.11-.9-.05-.08-.18-.13-.38-.23-.2-.1-1.18-.58-1.36-.65-.18-.07-.31-.1-.44.1-.13.2-.5.65-.62.78-.11.13-.23.15-.43.05-.2-.1-.84-.31-1.6-.99-.59-.52-.99-1.17-1.1-1.37-.12-.2-.01-.31.09-.41.09-.09.2-.23.3-.35.1-.12.13-.2.2-.33.07-.13.03-.25-.02-.35-.05-.1-.44-1.07-.61-1.46-.16-.39-.33-.33-.44-.34-.11-.01-.25-.01-.38-.01z"/></svg>
-WhatsApp
-<small>081 547 2061</small>
-</a>
-<a class="btn call" href="tel:+27815472061">
-<svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-Call
-<small>081 547 2061</small>
-</a>
-<a class="btn fb" href="https://www.facebook.com/" target="_blank" rel="noopener">
-<svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
-Facebook
-<small>Find us</small>
-</a>
-<a class="btn map" href="https://maps.google.com/?q=922+Impofu+Street,+Senaoane" target="_blank" rel="noopener">
-<svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-Directions
-<small>922 Impofu Street, Senaoane</small>
-</a>
-</div>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spankie Corporate | Vuma & Afrihost Home WiFi in Chiawelo, Soweto</title>
+<meta name="description" content="Walk-in connectivity centre at 674 Tsianda Street, Chiawelo Extension 3, Soweto. Home WiFi sign-ups for Vuma Fibre and Afrihost, reactivations and support for all major ISPs.">
+<meta name="theme-color" content="#0b0a50">
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Spankie Corporate (Pty) Ltd","image":"https://spankie.example/images/favicon-512.png","telephone":"+27790820006","email":"spankietn@gmail.com","address":{"@type":"PostalAddress","streetAddress":"674 Tsianda Street, Chiawelo Extension 3","addressLocality":"Soweto","postalCode":"1818","addressCountry":"ZA"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"14:00"}],"sameAs":["https://www.facebook.com/profile.php?id=61597179611217"]}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.5-5.26c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.89 9.88M20.46 3.49A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.48-8.41"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.9 11.85v-8.38H7.08V12h3.02V9.36c0-3 1.79-4.67 4.53-4.67 1.31 0 2.69.23 2.69.23v2.95h-1.52c-1.49 0-1.96.93-1.96 1.87V12h3.33l-.53 3.47h-2.8v8.38A12 12 0 0 0 24 12z"/></symbol>
+</svg>
 
-<h2>Gallery</h2>
-<p class="sub">Tap to enlarge.</p>
-<div class="gal">
-<button class="g" type="button"><img alt="Nail art" src="https://via.placeholder.com/300x400/f3c9d8/4a1630?text=Gallery"></button>
-<button class="g" type="button"><img alt="Nail art" src="https://via.placeholder.com/300x400/f3c9d8/4a1630?text=Gallery"></button>
-<button class="g wide" type="button"><img alt="Nail art" src="https://via.placeholder.com/600x450/f3c9d8/4a1630?text=Gallery"></button>
-<button class="g" type="button"><img alt="Nail art" src="https://via.placeholder.com/300x400/f3c9d8/4a1630?text=Gallery"></button>
-<button class="g" type="button"><img alt="Nail art" src="https://via.placeholder.com/300x400/f3c9d8/4a1630?text=Gallery"></button>
-</div>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#home" class="logo" aria-label="Spankie Corporate home"><img src="images/logo-horizontal.png" alt="Spankie Corporate" class="logo-img" width="800" height="358"></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:+27790820006" class="btn btn-ghost"><svg class="ic"><use href="#i-phone"/></svg>Call</a>
+      <a href="https://wa.me/27790820006?text=Hi%20Spankie%20Corporate%2C%20I%20need%20help%20with%20WiFi%20%2F%20ISP" class="btn btn-wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
 
-<dialog id="lb"><img alt=""><button type="button">Close</button></dialog>
+<main>
+<section class="hero" id="home">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <div class="hero-text">
+      <p class="badge">Walk-in centre, Chiawelo Ext 3</p>
+      <h1>Home WiFi, sorted face to face in Soweto</h1>
+      <p class="lead">Sign up, reactivate or get help with Vuma Fibre, Afrihost and other major providers. Walk in during opening hours. No appointment needed.</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/27790820006?text=Hi%20Spankie%20Corporate%2C%20I%20want%20to%20sign%20up%20for%20WiFi" class="btn btn-sun btn-lg" target="_blank" rel="noopener">Sign up on WhatsApp</a>
+        <a href="tel:+27790820006" class="btn btn-line btn-lg">Call 079 082 0006</a>
+      </div>
+      <address class="hero-meta">674 Tsianda Street, Chiawelo Extension 3, Soweto, 1818<br>Mon to Fri 09:00 to 17:00 &middot; Sat 09:00 to 14:00</address>
+    </div>
+    <figure class="hero-photo">
+      <img src="images/IMG-20261204-WA0069.jpg" alt="Spankie Corporate shopfront with Joy Fibre and prepaid fibre window displays" width="900" height="1200">
+    </figure>
+  </div>
+</section>
 
-<h2>Videos</h2>
-<p class="sub">Our work in action.</p>
-<div class="vids">
-<video controls playsinline preload="metadata" poster="" src="video1.mp4"></video>
-<video controls playsinline preload="metadata" poster="" src="video2.mp4"></video>
-</div>
+<section class="reach" aria-label="Ways to reach us">
+  <div class="container reach-grid">
+    <a href="tel:+27790820006"><svg class="ic"><use href="#i-phone"/></svg><b>Call</b><span>079 082 0006</span></a>
+    <a href="https://wa.me/27790820006?text=Hi%20Spankie%20Corporate%2C%20I%20need%20help" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><b>WhatsApp</b><span>Chat with us now</span></a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Spankie+Corporate+674+Tsianda+Street+Chiawelo+Extension+3+Soweto+1818" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg><b>Google Maps</b><span>Get directions</span></a>
+    <a href="https://www.facebook.com/profile.php?id=61597179611217" target="_blank" rel="noopener"><svg class="ic"><use href="#i-fb"/></svg><b>Facebook</b><span>Follow our page</span></a>
+  </div>
+</section>
 
-<h2>Price list</h2>
-<p class="sub">Tap a service to see prices.</p>
-<details><summary>Plain nails</summary><ul>
-<li><span>Short acrylic nails (1-2)</span><span class="pr"><b>R150</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Short%20acrylic%20nails%20%281-2%29%20%28R150%29%20-%20Plain%20nails." target="_blank" rel="noopener" aria-label="Book Short acrylic nails (1-2)">Book</a></span></li><li><span>M/Long acrylic nails (3-4)</span><span class="pr"><b>R160</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20M%2FLong%20acrylic%20nails%20%283-4%29%20%28R160%29%20-%20Plain%20nails." target="_blank" rel="noopener" aria-label="Book M/Long acrylic nails (3-4)">Book</a></span></li><li><span>Short gel nails</span><span class="pr"><b>R160</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Short%20gel%20nails%20%28R160%29%20-%20Plain%20nails." target="_blank" rel="noopener" aria-label="Book Short gel nails">Book</a></span></li><li><span>M/long gel nails</span><span class="pr"><b>R190</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20M%2Flong%20gel%20nails%20%28R190%29%20-%20Plain%20nails." target="_blank" rel="noopener" aria-label="Book M/long gel nails">Book</a></span></li><li><span>Acrylic overlay (no tips)</span><span class="pr"><b>R120</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Acrylic%20overlay%20%28no%20tips%29%20%28R120%29%20-%20Plain%20nails." target="_blank" rel="noopener" aria-label="Book Acrylic overlay (no tips)">Book</a></span></li><li><span>Gel overlay</span><span class="pr"><b>R100</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Gel%20overlay%20%28R100%29%20-%20Plain%20nails." target="_blank" rel="noopener" aria-label="Book Gel overlay">Book</a></span></li></ul></details>
-<details><summary>Frenchies and art</summary><ul>
-<li><span>Short plain frenchies / ombre</span><span class="pr"><b>R220</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Short%20plain%20frenchies%20%2F%20ombre%20%28R220%29%20-%20Frenchies%20and%20art." target="_blank" rel="noopener" aria-label="Book Short plain frenchies / ombre">Book</a></span></li><li><span>M/L plain frenchies / ombre</span><span class="pr"><b>R250</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20M%2FL%20plain%20frenchies%20%2F%20ombre%20%28R250%29%20-%20Frenchies%20and%20art." target="_blank" rel="noopener" aria-label="Book M/L plain frenchies / ombre">Book</a></span></li><li><span>Frenchies with design</span><span class="pr"><b>+R50</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Frenchies%20with%20design%20%28%2BR50%29%20-%20Frenchies%20and%20art." target="_blank" rel="noopener" aria-label="Book Frenchies with design">Book</a></span></li><li><span>Double frenchies</span><span class="pr"><b>+R30</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Double%20frenchies%20%28%2BR30%29%20-%20Frenchies%20and%20art." target="_blank" rel="noopener" aria-label="Book Double frenchies">Book</a></span></li><li><span>Stones per finger</span><span class="pr"><b>R5</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Stones%20per%20finger%20%28R5%29%20-%20Frenchies%20and%20art." target="_blank" rel="noopener" aria-label="Book Stones per finger">Book</a></span></li><li><span>Marble, croc and simple drawing (per finger)</span><span class="pr"><b>R10</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Marble%2C%20croc%20and%20simple%20drawing%20%28per%20finger%29%20%28R10%29%20-%20Frenchies%20and%20art." target="_blank" rel="noopener" aria-label="Book Marble, croc and simple drawing (per finger)">Book</a></span></li><li><span>Chrome</span><span class="pr"><b>+R30</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Chrome%20%28%2BR30%29%20-%20Frenchies%20and%20art." target="_blank" rel="noopener" aria-label="Book Chrome">Book</a></span></li><li><span>3D flower per finger</span><span class="pr"><b>R15</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%203D%20flower%20per%20finger%20%28R15%29%20-%20Frenchies%20and%20art." target="_blank" rel="noopener" aria-label="Book 3D flower per finger">Book</a></span></li></ul></details>
-<details><summary>Pedicure</summary><ul>
-<li><span>Gel toes</span><span class="pr"><b>R100</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Gel%20toes%20%28R100%29%20-%20Pedicure." target="_blank" rel="noopener" aria-label="Book Gel toes">Book</a></span></li><li><span>Acrylic toes</span><span class="pr"><b>R150</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Acrylic%20toes%20%28R150%29%20-%20Pedicure." target="_blank" rel="noopener" aria-label="Book Acrylic toes">Book</a></span></li><li><span>Frenchies</span><span class="pr"><b>+R30</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Frenchies%20%28%2BR30%29%20-%20Pedicure." target="_blank" rel="noopener" aria-label="Book Frenchies">Book</a></span></li><li><span>Footscrub</span><span class="pr"><b>R150</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Footscrub%20%28R150%29%20-%20Pedicure." target="_blank" rel="noopener" aria-label="Book Footscrub">Book</a></span></li></ul></details>
-<details><summary>Eyelashes</summary><ul>
-<li><span>Classic individual lashes</span><span class="pr"><b>R150</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Classic%20individual%20lashes%20%28R150%29%20-%20Eyelashes." target="_blank" rel="noopener" aria-label="Book Classic individual lashes">Book</a></span></li><li><span>Hybrid individual lashes</span><span class="pr"><b>R180</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Hybrid%20individual%20lashes%20%28R180%29%20-%20Eyelashes." target="_blank" rel="noopener" aria-label="Book Hybrid individual lashes">Book</a></span></li><li><span>Volume lashes</span><span class="pr"><b>R200</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Volume%20lashes%20%28R200%29%20-%20Eyelashes." target="_blank" rel="noopener" aria-label="Book Volume lashes">Book</a></span></li><li><span>Cateye / wispy</span><span class="pr"><b>+R20</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Cateye%20%2F%20wispy%20%28%2BR20%29%20-%20Eyelashes." target="_blank" rel="noopener" aria-label="Book Cateye / wispy">Book</a></span></li><li><span>Lash removal</span><span class="pr"><b>R40</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Lash%20removal%20%28R40%29%20-%20Eyelashes." target="_blank" rel="noopener" aria-label="Book Lash removal">Book</a></span></li><li><span>Refill</span><span class="pr"><b>R100</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Refill%20%28R100%29%20-%20Eyelashes." target="_blank" rel="noopener" aria-label="Book Refill">Book</a></span></li></ul></details>
-<details><summary>Male grooming</summary><ul>
-<li><span>Buff and shine</span><span class="pr"><b>R100</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Buff%20and%20shine%20%28R100%29%20-%20Male%20grooming." target="_blank" rel="noopener" aria-label="Book Buff and shine">Book</a></span></li><li><span>Free design</span><span class="pr"><b>Free</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Free%20design%20%28Free%29%20-%20Male%20grooming." target="_blank" rel="noopener" aria-label="Book Free design">Book</a></span></li></ul></details>
-<details><summary>Extras</summary><ul>
-<li><span>Refill</span><span class="pr"><b>R100</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Refill%20%28R100%29%20-%20Extras." target="_blank" rel="noopener" aria-label="Book Refill">Book</a></span></li><li><span>Soak off</span><span class="pr"><b>R50</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Soak%20off%20%28R50%29%20-%20Extras." target="_blank" rel="noopener" aria-label="Book Soak off">Book</a></span></li><li><span>Foreign soak off</span><span class="pr"><b>R70</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Foreign%20soak%20off%20%28R70%29%20-%20Extras." target="_blank" rel="noopener" aria-label="Book Foreign soak off">Book</a></span></li><li><span>Repair (per nail)</span><span class="pr"><b>R15</b><a class="bk" href="https://wa.me/27815472061?text=Hi%20Kaycee%20Pink%2C%20I%27d%20like%20to%20book%3A%20Repair%20%28per%20nail%29%20%28R15%29%20-%20Extras." target="_blank" rel="noopener" aria-label="Book Repair (per nail)">Book</a></span></li></ul></details>
+<section class="partners" aria-label="Partners"><div class="container partners-inner"><p>Working hand in hand with</p><div class="partner-logos"><img src="images/vuma-tag.png" alt="Vuma" width="242" height="92"><span class="afri">afrihost</span></div></div></section>
 
-<p class="addr"><strong>Kaycee Pink Beauty Bar</strong>922 Impofu Street, Senaoane<br>081 547 2061</p>
-</main><script>
-(function(){var d=document.getElementById("lb"),im=d.querySelector("img");
-document.querySelectorAll(".g").forEach(function(b){b.addEventListener("click",function(){var s=b.querySelector("img");im.src=s.src;im.alt=s.alt;d.showModal()});});
-d.querySelector("button").addEventListener("click",function(){d.close()});
-d.addEventListener("click",function(e){if(e.target===d)d.close()});})();
-</script></body></html>
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div class="about-photo"><img src="images/IMG-20261204-WA0058.jpg" alt="Afrihost support desk inside the Spankie Corporate centre" loading="lazy"></div>
+    <div class="about-text">
+      <h2>Bridging the digital divide, one household at a time</h2>
+      <p>Spankie Corporate is a Soweto-based walk-in connectivity centre. Visit our Chiawelo office for new sign-ups and reactivations, customer queries, and help with all major internet service providers, including Afrihost activations.</p>
+      <p>We work closely with Vuma and Afrihost to get households connected. Our mission is to bring reliable, affordable internet to homes across South Africa.</p>
+      <ul class="ticks">
+        <li>Walk-in help for all major ISPs</li>
+        <li>Afrihost new activations and reactivations</li>
+        <li>Customer queries and support</li>
+        <li>Onsite services available</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section services" id="services">
+  <div class="container">
+    <h2>What we do</h2>
+    <ul class="svc-list">
+      <li><h3>Affordable home WiFi</h3><p>Vuma Fibre, Afrihost and prepaid packages that suit your budget. We help you pick the right plan.</p></li>
+      <li><h3>Afrihost activations</h3><p>New sign-ups and reactivations handled in-store, so you get online quickly.</p></li>
+      <li><h3>Reactivations</h3><p>Connection lapsed? We reactivate Afrihost and other providers and get you back online.</p></li>
+      <li><h3>ISP support and queries</h3><p>Billing, technical questions and account help for all major providers.</p></li>
+      <li><h3>Multi-device connectivity</h3><p>Stable WiFi for modern households, with prepaid fibre that connects up to 10 devices.</p></li>
+      <li><h3>Walk-in centre</h3><p>Friendly, face-to-face help at our Chiawelo office. No appointment needed.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="container order-inner">
+    <div>
+      <h2>Ready to sign up or need help?</h2>
+      <p>Message or call and we will take care of it. Prefer email? <a href="mailto:spankietn@gmail.com">spankietn@gmail.com</a></p>
+    </div>
+    <div class="order-buttons">
+      <a href="https://wa.me/27790820006?text=Hi%20Spankie%20Corporate%2C%20I%20want%20to%20sign%20up%20for%20a%20new%20WiFi%20package" class="btn btn-sun btn-lg" target="_blank" rel="noopener">WhatsApp to sign up</a>
+      <a href="tel:+27790820006" class="btn btn-line btn-lg">Call 079 082 0006</a>
+      <a href="tel:+27847216698" class="btn btn-line btn-lg">Alt: 084 721 6698</a>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <h2>See us in action</h2>
+    <div class="gallery-grid">
+      <figure class="g-large"><img src="images/IMG-20261204-WA0061.jpg" alt="Spankie Corporate and Afrihost team group photo" loading="lazy"><figcaption>Our team</figcaption></figure>
+      <figure><img src="images/IMG-20261204-WA0057.jpg" alt="Vuma activation outside the centre" loading="lazy"><figcaption>Community activations</figcaption></figure>
+      <figure><img src="images/IMG-20261204-WA0060.jpg" alt="Afrihost team at an outdoor activation" loading="lazy"><figcaption>Outdoor promotions</figcaption></figure>
+      <figure><img src="images/IMG-20261204-WA0055.jpg" alt="Team member at a Vuma event" loading="lazy"><figcaption>Partner events</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="faq">
+  <div class="container">
+    <h2>Questions people ask</h2>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-question" aria-expanded="false">Which providers do you help with?<span class="faq-icon">+</span></button><div class="faq-answer"><p>We work with Vuma Fibre and Afrihost, and assist walk-in clients with other major internet service providers too: new connections, reactivations, billing help and technical support.</p></div></div>
+      <div class="faq-item"><button class="faq-question" aria-expanded="false">Can I get support for an existing connection?<span class="faq-icon">+</span></button><div class="faq-answer"><p>Yes. Bring your account details and we will assist you in-store.</p></div></div>
+      <div class="faq-item"><button class="faq-question" aria-expanded="false">What are your opening hours?<span class="faq-icon">+</span></button><div class="faq-answer"><p>Monday to Friday: 09:00 to 17:00<br>Saturday: 09:00 to 14:00<br>Closed on Sundays and public holidays.</p></div></div>
+      <div class="faq-item"><button class="faq-question" aria-expanded="false">Where are you located?<span class="faq-icon">+</span></button><div class="faq-answer"><p>674 Tsianda Street, Chiawelo Extension 3, Soweto, 1818. Use the Google Maps link in the contact section for directions.</p></div></div>
+      <div class="faq-item"><button class="faq-question" aria-expanded="false">Do I need an appointment?<span class="faq-icon">+</span></button><div class="faq-answer"><p>No. Walk-ins are welcome during opening hours. WhatsApp us beforehand and we can prepare.</p></div></div>
+      <div class="faq-item"><button class="faq-question" aria-expanded="false">How do I pay?<span class="faq-icon">+</span></button><div class="faq-answer"><p>Recharge and sign-up payments run through PayFast and Lesaka EasyPay, as shown on our shopfront. Ask our team which suits your package.</p></div></div>
+      <div class="faq-item"><button class="faq-question" aria-expanded="false">Can you help me choose a package?<span class="faq-icon">+</span></button><div class="faq-answer"><p>Yes. Tell us how many people and devices use the internet at home, what you mostly do online and your budget, and we will recommend suitable options.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="container">
+    <h2>Visit or reach us</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card">
+          <h3>Address</h3>
+          <address>674 Tsianda Street<br>Chiawelo Extension 3<br>Soweto, 1818</address>
+          <p class="links"><a href="https://www.google.com/maps/search/?api=1&query=Spankie+Corporate+674+Tsianda+Street+Chiawelo+Extension+3+Soweto+1818" target="_blank" rel="noopener">Open in Google Maps</a><a href="https://www.facebook.com/profile.php?id=61597179611217" target="_blank" rel="noopener">Find us on Facebook</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>Phone, WhatsApp and email</h3>
+          <p><a href="tel:+27790820006">+27 79 082 0006</a> (also WhatsApp)<br><a href="tel:+27847216698">+27 84 721 6698</a> (secondary)<br><a href="mailto:spankietn@gmail.com">spankietn@gmail.com</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>Opening hours</h3>
+          <p>Mon to Fri: 09:00 to 17:00<br>Saturday: 09:00 to 14:00<br>Sunday: Closed</p>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Send a quick enquiry</h3>
+          <p class="form-note">It opens WhatsApp with your details filled in.</p>
+          <div class="form-group"><label for="name">Your name</label><input type="text" id="name" name="name" required placeholder="Full name" autocomplete="name"></div>
+          <div class="form-group"><label for="phone">Phone / WhatsApp</label><input type="tel" id="phone" name="phone" required placeholder="e.g. 079 123 4567" autocomplete="tel"></div>
+          <div class="form-group"><label for="service">What do you need?</label>
+            <select id="service" name="service" required>
+              <option value="">Select an option</option>
+              <option value="New WiFi Sign-up">New WiFi / fibre sign-up</option>
+              <option value="Afrihost Activation">Afrihost new activation</option>
+              <option value="Reactivation">Reactivation</option>
+              <option value="Support / Query">Support or query</option>
+              <option value="Other">Other</option>
+            </select></div>
+          <div class="form-group"><label for="message">Message (optional)</label><textarea id="message" name="message" rows="3" placeholder="Any extra details"></textarea></div>
+          <button type="submit" class="btn btn-navy btn-block">Send via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+    <div class="map"><iframe title="Spankie Corporate on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=674+Tsianda+Street+Chiawelo+Extension+3+Soweto+1818&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="chip" aria-label="Back to top"><img src="images/logo-lockup.png" alt="Vuma and Spankie Corporate" width="512" height="240"></a>
+        <p>Helping Soweto households get online with affordable, reliable internet.</p>
+      </div>
+      <div class="footer-links"><h4>Explore</h4><a href="#about">About</a><a href="#services">Services</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+      <div class="footer-contact"><h4>Get in touch</h4>
+        <a href="tel:+27790820006">079 082 0006</a>
+        <a href="https://wa.me/27790820006" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.facebook.com/profile.php?id=61597179611217" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Spankie+Corporate+674+Tsianda+Street+Chiawelo+Extension+3+Soweto+1818" target="_blank" rel="noopener">Google Maps</a>
+        <a href="mailto:spankietn@gmail.com">spankietn@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Spankie Corporate (Pty) Ltd &middot; Reg: 2023/823705/07</p><p>674 Tsianda Street, Chiawelo Extension 3, Soweto, 1818</p><p class="credit">Designed &amp; developed by <a href="mailto:cijasolutins@gmail.com">Cija Business Solutions</a></p></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/27790820006?text=Hi%20Spankie%20Corporate%2C%20I%20need%20help%20with%20WiFi" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="28" height="28"><use href="#i-wa"/></svg></a>
+<script src="script.js"></script>
+</body>
+</html>
